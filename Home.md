@@ -36,5 +36,6 @@ process.
 ## Foundations
 
 * **[libloragw HAL](libloragw-HAL)** — the SX1302 concentrator driver shared by every daemon/utility in this repo.
-* **[Helper Utilities and Hardware](Helper-Utilities-and-Hardware)** — bring-up tools (`util_boot`, `util_chip_id`, `util_net_downlink`, `util_spectral_scan`) and supported hardware.
+* **[Supported Hardware](Supported-Hardware)** — the concentrator chipset and gateway platforms this repository targets, including the Milesight UG56 and the official Semtech Corecell evaluation board + Raspberry Pi.
+* **[Helper Utilities and Hardware](Helper-Utilities-and-Hardware)** — bring-up tools (`util_boot`, `util_chip_id`, `util_net_downlink`, `util_spectral_scan`).
 * **[Continuous Integration and Releases](Continuous-Integration-and-Releases)** — the `v*`-tag release pipeline that cross-compiles `clusterduckd` for arm64 and mipsel.
