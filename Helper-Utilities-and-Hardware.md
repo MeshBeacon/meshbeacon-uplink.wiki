@@ -24,6 +24,15 @@ Region/interface/front-end combinations are selected via the matching
 `global_conf.json.*` file — see
 [Configuration Reference §5](Configuration-Reference#5-regioninterface-configuration-matrix).
 
+Any gateway board built around this SX1302/SX1250 (or SX1255/SX1257)
+chipset combination is supported, including:
+
+* **Milesight UG56** — SPI-connected SX1302/SX1250 indoor gateway.
+* **Semtech Corecell evaluation board paired with a Raspberry Pi** — the
+  official Semtech reference platform (SX1302 Corecell concentrator HAT +
+  Raspberry Pi host), used as the reference design this repository's HAL
+  is validated against.
+
 ## 2. `util_boot`
 
 Switches a USB-connected concentrator's onboard STM32 MCU into DFU mode so
