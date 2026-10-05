@@ -117,7 +117,7 @@ page for the exact invocations, which can be run locally too.
 Both SPI and USB interfaces are supported. USB Corecell boards carry an
 onboard STM32 MCU acting as a USB↔SPI bridge; it must be flashed with the
 firmware in [mcu_bin](https://github.com/MeshBeacon/meshbeacon-uplink/tree/main/mcu_bin)
-before use — see [util_boot](Helper-Utilities-and-Hardware#2-util_boot).
+before use — see [util_boot](Helper-Utilities-and-Hardware#3-util_boot).
 
 Select the interface either via command line:
 

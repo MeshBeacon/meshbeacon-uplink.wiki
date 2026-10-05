@@ -42,7 +42,7 @@ functions, all used directly in `clusterduckd.c`'s threads (see
 | `lgw_send` | Called by `thread_jit` at the scheduled TX timestamp |
 | `lgw_status` | Checking when a TX has actually completed |
 | `lgw_get_trigcnt` / `lgw_get_instcnt` | GPS/PPS-relative and raw internal counter reads, used for beacon/timestamp math |
-| `lgw_get_eui` | Reads the chip's EUI (also exposed standalone via [`util_chip_id`](Helper-Utilities-and-Hardware#3-util_chip_id)) |
+| `lgw_get_eui` | Reads the chip's EUI (also exposed standalone via [`util_chip_id`](Helper-Utilities-and-Hardware#4-util_chip_id)) |
 | `lgw_get_temperature` | Concentrator temperature |
 | `lgw_time_on_air` | Time-on-air calculation for scheduling |
 | `lgw_spectral_scan_start` / `_get_status` / `_get_results` / `_abort` | Driven by `thread_spectral_scan` when enabled |
